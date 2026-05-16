@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: raw
+    database: HIDDEN_GEMS
+    schema: RAW
+    tables:
+      - name: city_income_rent
+      - name: city_price_parity

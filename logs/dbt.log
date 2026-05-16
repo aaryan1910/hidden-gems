@@ -1,0 +1,30 @@
+[0m13:17:59.872237 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c7173a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d7b8310>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d7b8640>]}
+
+
+============================== 13:17:59.874333 | 823ac028-976b-453e-ab34-87bbfbcf3717 ==============================
+[0m13:17:59.874333 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m13:17:59.874603 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'fail_fast': 'False', 'invocation_command': 'dbt init hidden_gems', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'quiet': 'False', 'static_parser': 'True', 'no_print': 'None', 'use_colors': 'True', 'introspect': 'True', 'log_path': 'logs', 'version_check': 'True', 'target_path': 'None', 'use_experimental_parser': 'False', 'warn_error': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'True', 'profiles_dir': '/Users/aaryangaikwad/.dbt', 'write_json': 'True', 'partial_parse': 'True', 'empty': 'None', 'indirect_selection': 'eager', 'debug': 'False', 'cache_selected_only': 'False', 'log_cache_events': 'False'}
+[0m13:17:59.879016 [debug] [MainThread]: Starter project path: /Users/aaryangaikwad/Documents/Data Engineering/hidden-gem/venv/lib/python3.9/site-packages/dbt/include/starter_project
+[0m13:17:59.881876 [info ] [MainThread]: 
+Your new dbt project "hidden_gems" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m13:17:59.882058 [info ] [MainThread]: Setting up your profile.
+[0m13:19:34.335075 [info ] [MainThread]: Profile hidden_gems written to /Users/aaryangaikwad/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m13:19:34.359207 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 94.52127, "process_in_blocks": "0", "process_kernel_time": 0.160436, "process_mem_max_rss": "122191872", "process_out_blocks": "0", "process_user_time": 0.815306}
+[0m13:19:34.360088 [debug] [MainThread]: Command `dbt init` succeeded at 13:19:34.359992 after 94.52 seconds
+[0m13:19:34.360401 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c7173a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d877070>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d78f730>]}
+[0m13:19:34.360789 [debug] [MainThread]: Flushing usage events
+[0m13:19:34.959991 [debug] [MainThread]: An error was encountered while trying to flush usage events
